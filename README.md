@@ -37,7 +37,8 @@ npm run setup
 
 ```
 resume/
-├── core.md                 # Your master resume (source of truth)
+├── content_src/
+│   └── core.md           # Your master resume (source of truth)
 ├── package.json           # Node.js dependencies
 ├── generate.js            # Main generation script
 ├── styles/
@@ -60,7 +61,7 @@ resume/
 ### 1. Generate Basic Resume
 
 ```bash
-# Generate PDF from core.md
+# Generate PDF from content_src/core.md
 npm run build
 # OR
 node generate.js build
@@ -78,7 +79,7 @@ node generate.js company google
 ```
 
 This will:
-1. Create `custom/google/google-resume.md` (copy of core.md)
+1. Create `custom/google/google-resume.md` (copy of content_src/core.md)
 2. Create `custom/google/google-styles.css` (copy of default styles)
 3. Generate `output/google-resume-latest.pdf`
 
@@ -102,7 +103,7 @@ node generate.js clean
 
 ### Editing Content
 
-1. **Master resume**: Edit `core.md`
+1. **Master resume**: Edit `content_src/core.md`
 2. **Company-specific**: Edit `custom/[company]/[company]-resume.md`
 
 ### Styling
@@ -130,7 +131,7 @@ You can easily customize colors by editing CSS variables:
 
 ```bash
 # Edit your resume
-vim core.md
+vim content_src/core.md
 
 # Generate updated PDF
 npm run build
@@ -186,11 +187,11 @@ done
 
 ### Version Control
 
-1. **Commit core.md changes** regularly
+1. **Commit content_src/core.md changes** regularly
 2. **Track company customizations** in separate commits
 3. **Use descriptive commit messages**:
    ```bash
-   git add core.md && git commit -m "Add new React project experience"
+   git add content_src/core.md && git commit -m "Add new React project experience"
    git add custom/google/ && git commit -m "Customize for Google SWE application"
    ```
 

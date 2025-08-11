@@ -1,15 +1,12 @@
 # ISKANDAR MAMADNAZAROV
-**Front-End / Full-Stack Web Developer (React, Vue, TypeScript, Node.js, Accessibility)**  
+**Front-End / Full-Stack Web Developer**  
+**(React, Vue, TypeScript, Node.js, Accessibility)**  
 Winnipeg (30 min), Manitoba, Canada  
 **Email:** iskandarko@gmail.com | **Phone:** +1 (438) 779-0593  
 **LinkedIn:** [linkedin.com/in/iskandar-m](https://linkedin.com/in/iskandar-m) | **Portfolio:** [iskandarko.github.io/website](https://iskandarko.github.io/website)  
 
----
-
 ## SUMMARY
 Passionate and versatile web developer with 6+ years of experience building responsive, accessible, and high-performance web applications. Deep expertise in JavaScript, HTML, CSS, TypeScript, React, Vue, and Node.js, with a strong track record in WCAG accessibility, UI/UX optimization, and enterprise-scale systems. Skilled in AI-powered coding tools to accelerate delivery and improve quality. Experienced in client-facing roles, training, and public speaking. Based in Manitoba and committed to long-term career growth in the province.
-
----
 
 ## CORE SKILLS
 - **Front-End:** JavaScript, React, Vue, Next.js, HTML5, CSS3, Tailwind, Bootstrap, BEM, WCAG, Accessibility Auditing  
@@ -19,8 +16,6 @@ Passionate and versatile web developer with 6+ years of experience building resp
 - **Tools:** Git, Docker, Storybook, Windsurf IDE (AI-assisted coding), VS Code, Postman  
 - **Other:** REST APIs, Redux, Vuex, Pinia, Agile/Scrum, Technical Training, Public Speaking  
 - **Languages:** English (C2), French (A2), Russian (Native)  
-
----
 
 ## PROFESSIONAL EXPERIENCE
 
@@ -56,12 +51,8 @@ Passionate and versatile web developer with 6+ years of experience building resp
 ### Additional Experience
 **Senior Engineering Coordinator – SIBUR | 2012–2019** – Led engineering coordination for large-scale EPC projects, developed documentation standards, and managed a 20-person team.
 
----
-
 ## EDUCATION
 **Master of Electric and Electronics Engineering** – Bauman Moscow State Technical University, 2005–2012  
-
----
 
 ## HIGHLIGHTS & EXTRAS
 - **AI Tools:** Regularly use AI-powered IDE assistants for productivity and learning.  

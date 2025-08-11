@@ -8,7 +8,7 @@ const chalk = require('chalk');
 
 // Configuration
 const CONFIG = {
-  sourceFile: 'core.md',
+  sourceFile: 'content_src/core.md',
   outputDir: 'output',
   stylesDir: 'styles',
   customDir: 'custom',
