@@ -1,6 +1,6 @@
 # ISKANDAR MAMADNAZAROV
-**Front-End / Full-Stack Web Developer**  
-**(React, Vue, TypeScript, Node.js, Accessibility)**  
+## Front-End / Full-Stack Web Developer
+**React, Vue, TypeScript, Node.js, Accessibility**  
 Winnipeg (30 min), Manitoba, Canada  
 **Email:** iskandarko@gmail.com | **Phone:** +1 (438) 779-0593  
 **LinkedIn:** [linkedin.com/in/iskandar-m](https://linkedin.com/in/iskandar-m) | **Portfolio:** [iskandarko.github.io/website](https://iskandarko.github.io/website)  
@@ -37,7 +37,7 @@ Passionate and versatile web developer with 6+ years of experience building resp
 
 ### Developer – Kaspersky Lab | [kaspersky.com](https://kaspersky.com)
 **Remote – Moscow, Russia | Aug 2021 – May 2022**  
-- Enhanced Kaspersky Security Center Web Console using React, TypeScript, and Node.js.  
+- Contributed to company's flagship product Kaspersky Security Center Web Console using React, TypeScript, and Node.js.  
 - Implemented 20+ features improving functionality, security, and performance.  
 - Increased unit test coverage by 15%, reaching 90% overall.  
 - Improved logging system, reducing client issue resolution time.  
