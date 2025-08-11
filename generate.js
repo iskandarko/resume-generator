@@ -8,10 +8,10 @@ const chalk = require('chalk');
 
 // Configuration
 const CONFIG = {
-  sourceFile: 'content_src/core.md',
+  sourceFile: 'core_src/core.md',
   outputDir: 'output',
   stylesDir: 'styles',
-  customDir: 'custom',
+  customDir: 'custom_src',
   defaultStyle: 'resume.css'
 };
 

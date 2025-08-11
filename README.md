@@ -37,13 +37,13 @@ npm run setup
 
 ```
 resume/
-├── content_src/
+├── core_src/
 │   └── core.md           # Your master resume (source of truth)
 ├── package.json           # Node.js dependencies
 ├── generate.js            # Main generation script
 ├── styles/
 │   └── resume.css        # Default PDF styling
-├── custom/               # Company-specific customizations
+├── custom_src/           # Company-specific customizations
 │   ├── google/
 │   │   ├── google-resume.md
 │   │   └── google-styles.css
@@ -61,7 +61,7 @@ resume/
 ### 1. Generate Basic Resume
 
 ```bash
-# Generate PDF from content_src/core.md
+# Generate PDF from core_src/core.md
 npm run build
 # OR
 node generate.js build
@@ -79,8 +79,8 @@ node generate.js company google
 ```
 
 This will:
-1. Create `custom/google/google-resume.md` (copy of content_src/core.md)
-2. Create `custom/google/google-styles.css` (copy of default styles)
+1. Create `custom_src/google/google-resume.md` (copy of core_src/core.md)
+2. Create `custom_src/google/google-styles.css` (copy of default styles)
 3. Generate `output/google-resume-latest.pdf`
 
 Now you can customize the markdown and styles for Google specifically!
@@ -103,8 +103,8 @@ node generate.js clean
 
 ### Editing Content
 
-1. **Master resume**: Edit `content_src/core.md`
-2. **Company-specific**: Edit `custom/[company]/[company]-resume.md`
+1. **Master resume**: Edit `core_src/core.md`
+2. **Company-specific**: Edit `custom_src/[company]/[company]-resume.md`
 
 ### Styling
 
@@ -131,7 +131,7 @@ You can easily customize colors by editing CSS variables:
 
 ```bash
 # Edit your resume
-vim content_src/core.md
+vim core_src/core.md
 
 # Generate updated PDF
 npm run build
@@ -147,8 +147,8 @@ open output/resume-latest.pdf
 node generate.js company google
 
 # Customize for Google
-vim custom/google/google-resume.md
-vim custom/google/google-styles.css
+vim custom_src/google/google-resume.md
+vim custom_src/google/google-styles.css
 
 # Generate Google PDF
 node generate.js company google
@@ -187,12 +187,12 @@ done
 
 ### Version Control
 
-1. **Commit content_src/core.md changes** regularly
+1. **Commit core_src/core.md changes** regularly
 2. **Track company customizations** in separate commits
 3. **Use descriptive commit messages**:
    ```bash
-   git add content_src/core.md && git commit -m "Add new React project experience"
-   git add custom/google/ && git commit -m "Customize for Google SWE application"
+   git add core_src/core.md && git commit -m "Add new React project experience"
+   git add custom_src/google/ && git commit -m "Customize for Google SWE application"
    ```
 
 ### File Organization
