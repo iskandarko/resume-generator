@@ -1,0 +1,26 @@
+{
+  "name": "resume-workflow",
+  "version": "1.0.0",
+  "description": "Automated resume generation from markdown to beautiful PDF",
+  "main": "generate.js",
+  "scripts": {
+    "build": "node generate.js build",
+    "build:company": "node generate.js company",
+    "setup": "npm install",
+    "clean": "rm -rf output/*.pdf"
+  },
+  "keywords": ["resume", "markdown", "pdf", "automation"],
+  "author": "Iskandar Mamadnazarov",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "fs-extra": "^11.1.1",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
