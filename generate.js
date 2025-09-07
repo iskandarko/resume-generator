@@ -38,15 +38,16 @@ function checkRequiredTools() {
 }
 
 // Generate PDF using Pandoc
-async function generatePDF(inputFile, outputFile, cssFile, company = null) {
+async function generatePDF(inputFile, outputFile, cssFile, company = null, type = 'resume') {
   const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
   const finalOutputFile = company 
-    ? `${CONFIG.outputDir}/${company}-resume-${timestamp}.pdf`
-    : `${CONFIG.outputDir}/resume-${timestamp}.pdf`;
+    ? `${CONFIG.outputDir}/${company}-${type}-${timestamp}.pdf`
+    : `${CONFIG.outputDir}/${type}-${timestamp}.pdf`;
 
-  console.log(chalk.blue(`📄 Generating PDF: ${finalOutputFile}`));
+  console.log(chalk.blue(`📄 Generating ${type} PDF: ${finalOutputFile}`));
 
   try {
+    const pageTitle = type === 'cover-letter' ? 'Cover Letter' : 'Resume';
     const pandocCommand = [
       'pandoc',
       inputFile,
@@ -55,33 +56,34 @@ async function generatePDF(inputFile, outputFile, cssFile, company = null) {
       '--css', cssFile,
       '--standalone',
       '--self-contained',
-      '--metadata', 'pagetitle="Resume"'
+      '--metadata', `pagetitle="${pageTitle}"`
     ].join(' ');
 
     execSync(pandocCommand, { stdio: 'inherit' });
     
     // Also create a latest version without timestamp
     const latestFile = company 
-      ? `${CONFIG.outputDir}/${company}-resume-latest.pdf`
-      : `${CONFIG.outputDir}/resume-latest.pdf`;
+      ? `${CONFIG.outputDir}/${company}-${type}-latest.pdf`
+      : `${CONFIG.outputDir}/${type}-latest.pdf`;
     
     await fs.copy(finalOutputFile, latestFile);
     
-    console.log(chalk.green(`✅ PDF generated successfully!`));
+    console.log(chalk.green(`✅ ${pageTitle} PDF generated successfully!`));
     console.log(chalk.gray(`   📁 ${finalOutputFile}`));
     console.log(chalk.gray(`   📁 ${latestFile}`));
     
     return { timestamped: finalOutputFile, latest: latestFile };
   } catch (error) {
-    console.error(chalk.red('❌ Error generating PDF:'), error.message);
+    console.error(chalk.red(`❌ Error generating ${type} PDF:`), error.message);
     throw error;
   }
 }
 
-// Create company-specific resume
-async function createCompanyResume(company) {
+// Create company-specific resume and cover letter
+async function createCompanyFiles(company) {
   const customDir = path.join(CONFIG.customDir, company);
   const customMarkdown = path.join(customDir, `${company}-resume.md`);
+  const customCoverLetter = path.join(customDir, `${company}-cover-letter.md`);
   const customCSS = path.join(customDir, `${company}-styles.css`);
   
   await fs.ensureDir(customDir);
@@ -93,13 +95,25 @@ async function createCompanyResume(company) {
     console.log(chalk.gray(`   You can now customize this file for ${company}`));
   }
   
+  if (!await fs.pathExists(customCoverLetter)) {
+    // Create a basic cover letter template if it doesn't exist
+    const coverLetterTemplate = `# Cover Letter for ${company}\n\nDear Hiring Team,\n\n[Your cover letter content here]\n\nSincerely,\n[Your Name]`;
+    await fs.writeFile(customCoverLetter, coverLetterTemplate);
+    console.log(chalk.yellow(`📝 Created company-specific cover letter template: ${customCoverLetter}`));
+    console.log(chalk.gray(`   You can now customize this file for ${company}`));
+  }
+  
   if (!await fs.pathExists(customCSS)) {
     await fs.copy(path.join(CONFIG.stylesDir, CONFIG.defaultStyle), customCSS);
     console.log(chalk.yellow(`🎨 Created company-specific styles: ${customCSS}`));
     console.log(chalk.gray(`   You can customize the styling for ${company}`));
   }
   
-  return { markdown: customMarkdown, css: customCSS };
+  return { 
+    resumeMarkdown: customMarkdown, 
+    coverLetterMarkdown: customCoverLetter,
+    css: customCSS 
+  };
 }
 
 // List available company versions
@@ -177,8 +191,21 @@ async function main() {
           process.exit(1);
         }
         
-        const files = await createCompanyResume(company);
-        await generatePDF(files.markdown, null, files.css, company);
+        const files = await createCompanyFiles(company);
+        
+        // Generate resume PDF
+        await generatePDF(files.resumeMarkdown, null, files.css, company, 'resume');
+        
+        // Generate cover letter PDF if it exists and has content
+        if (await fs.pathExists(files.coverLetterMarkdown)) {
+          const coverLetterContent = await fs.readFile(files.coverLetterMarkdown, 'utf8');
+          // Only generate if it's not just the template
+          if (!coverLetterContent.includes('[Your cover letter content here]')) {
+            await generatePDF(files.coverLetterMarkdown, null, files.css, company, 'cover-letter');
+          } else {
+            console.log(chalk.yellow(`📝 Cover letter template found. Customize ${files.coverLetterMarkdown} and run again to generate PDF.`));
+          }
+        }
       } catch (error) {
         console.error(chalk.red('❌ Company build failed:'), error.message);
         process.exit(1);
@@ -212,4 +239,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { generatePDF, createCompanyResume };
+module.exports = { generatePDF, createCompanyFiles };

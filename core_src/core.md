@@ -1,7 +1,7 @@
 # ISKANDAR MAMADNAZAROV
 ## Front-End / Full-Stack Web Developer
 **React, Vue, TypeScript, Node.js, Accessibility**  
-Winnipeg (30 min), Manitoba, Canada  
+Winnipeg, Manitoba, Canada  
 **Email:** iskandarko@gmail.com | **Phone:** +1 (438) 779-0593  
 **LinkedIn:** [linkedin.com/in/iskandar-m](https://linkedin.com/in/iskandar-m) | **Website:** [iskandarko.github.io/website](https://iskandarko.github.io/website)  
 
@@ -24,7 +24,7 @@ Passionate and versatile web developer with 6+ years of experience building resp
 - Build modern, responsive, and accessible web applications using React, Next.js, Vue, TypeScript, Tailwind, and Node.js.  
 - Contribute to scientific research projects, including data analysis and visualization.  
 - Collaborate with stakeholders to deliver user-focused web applications.  
-- Integrate AI-assisted coding tools (Windsurf IDE, Claude) to accelerate development and refactoring.  
+- Integrate AI-assisted coding tools (Windsurf IDE, Claude, Gemeni, GPT) to accelerate development and refactoring.  
 
 ### Front-End Developer | Evolving Web | [evolvingweb.com](https://evolvingweb.com)
 **Hybrid | Montreal, QC | May 2022 – Jul 2025**  

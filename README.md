@@ -75,6 +75,8 @@ This creates:
 
 ```bash
 # Create customized version for a specific company
+npm run build:company google
+# OR 
 node generate.js company google
 ```
 
