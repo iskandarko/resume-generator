@@ -2,8 +2,8 @@
 ## Front-End / Full-Stack Web Developer
 **React, Vue, TypeScript, Node.js, Accessibility**  
 Winnipeg, Manitoba, Canada  
-**Email:** iskandarko@gmail.com | **Phone:** +1 (438) 779-0593  
-**LinkedIn:** [linkedin.com/in/iskandar-m](https://linkedin.com/in/iskandar-m) | **Website:** [iskandarko.github.io/website](https://iskandarko.github.io/website)  
+**Email:** [iskandarko@gmail.com](mailto:iskandarko@gmail.com) | **Phone:** +1 (438) 779-0593  
+**LinkedIn:** [linkedin.com/in/iskandar-m](https://linkedin.com/in/iskandar-m) | **Website:** [iskandarko.github.io/website](https://iskandarko.github.io/website)  | **GitHub:** [iskandarko](https://github.com/iskandarko)
 
 ## SUMMARY
 Passionate and versatile web developer with 6+ years of experience building responsive, accessible, and high-performance web applications. Deep expertise in JavaScript, HTML, CSS, TypeScript, React, Vue, and Node.js, with a strong track record in WCAG accessibility, UI/UX optimization, and enterprise-scale systems. Skilled in AI-powered coding tools to accelerate delivery and improve quality. Experienced in client-facing roles, training, technical writing, and public speaking. Based in Manitoba and committed to long-term career growth in the province.
