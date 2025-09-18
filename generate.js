@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+require('dotenv').config();
 const { program } = require('commander');
 const fs = require('fs-extra');
 const path = require('path');
@@ -14,6 +15,8 @@ const CONFIG = {
   customDir: 'custom_src',
   defaultStyle: 'resume.css'
 };
+
+const USER_NAME = process.env.USER_NAME || '';
 
 // Ensure required directories exist
 async function setupDirectories() {
@@ -41,8 +44,8 @@ function checkRequiredTools() {
 async function generatePDF(inputFile, outputFile, cssFile, company = null, type = 'resume') {
   const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
   const finalOutputFile = company 
-    ? `${CONFIG.outputDir}/${company}-${type}-${timestamp}.pdf`
-    : `${CONFIG.outputDir}/${type}-${timestamp}.pdf`;
+    ? `${CONFIG.outputDir}/${USER_NAME ? USER_NAME + '-' : ''}${company}-${type}-${timestamp}.pdf`
+    : `${CONFIG.outputDir}/${USER_NAME ? USER_NAME + '-' : ''}${type}-${timestamp}.pdf`;
 
   console.log(chalk.blue(`📄 Generating ${type} PDF: ${finalOutputFile}`));
 
@@ -63,9 +66,9 @@ async function generatePDF(inputFile, outputFile, cssFile, company = null, type 
     
     // Also create a latest version without timestamp
     const latestFile = company 
-      ? `${CONFIG.outputDir}/${company}-${type}-latest.pdf`
-      : `${CONFIG.outputDir}/${type}-latest.pdf`;
-    
+      ? `${CONFIG.outputDir}/${USER_NAME ? USER_NAME + '-' : ''}${company}-${type}.pdf`
+      : `${CONFIG.outputDir}/${USER_NAME ? USER_NAME + '-' : ''}${type}.pdf`;
+
     await fs.copy(finalOutputFile, latestFile);
     
     console.log(chalk.green(`✅ ${pageTitle} PDF generated successfully!`));
