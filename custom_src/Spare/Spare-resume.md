@@ -19,7 +19,7 @@ Experienced full-stack developer with 6+ years building innovative, reliable, an
 
 ## PROFESSIONAL EXPERIENCE
 
-### Full-Stack Web Developer | Independent Consultant
+### Full-Stack Web Developer | Independent Contractor
 **Remote | Winnipeg, MB | Jul 2025 – Present**  
 - Build modern, responsive, and accessible web applications using React, Next.js, Vue, TypeScript, Tailwind, and Node.js.  
 - Contribute to scientific research projects, including data analysis and visualization.  

@@ -1,20 +1,20 @@
 # ISKANDAR MAMADNAZAROV
-## Senior Full-Stack Web Engineer
-**Specializing in React, Vue, TypeScript, Node.js, Accessibility**  
-Winnipeg, Manitoba, Canada  (Open to relocate)  
+## Senior Full Stack Web Developer
+**React, Vue, TypeScript, Node.js, Accessibility**  
+Winnipeg, Manitoba, Canada (Open to relocate)  
 **Email:** iskandarko@gmail.com | **Phone:** +1 (438) 779-0593  
 **LinkedIn:** [linkedin.com/in/iskandar-m](https://linkedin.com/in/iskandar-m) | **Website:** [iskandarko.github.io/website](https://iskandarko.github.io/website)  
 
 ## SUMMARY
-Passionate full-stack engineer with 6+ years designing and delivering robust, scalable web applications for diverse industries. Adept at leading architecture, implementation, and technical quality for complex systems using React, Vue, TypeScript, Node.js, and Python. Strong advocate for accessibility, maintainable code, and high-impact solutions. Experienced in shaping technical direction, mentoring teams, and collaborating with stakeholders to deliver products that drive results. Committed to continuous learning, growth, and building exceptional user experiences.
+Passionate and versatile web developer with 6+ years of experience building responsive, accessible, and high-performance web applications. Deep expertise in JavaScript, HTML, CSS, TypeScript, React, Vue, and Node.js, with a strong track record in WCAG accessibility, UI/UX optimization, and enterprise-scale systems. Skilled in AI-powered coding tools to accelerate delivery and improve quality. Experienced in client-facing roles, training, technical writing, and public speaking. Based in Manitoba and committed to long-term career growth in the province.
 
 ## CORE SKILLS
-- **Front-End:** React, Vue, Next.js, JavaScript, TypeScript, HTML5, CSS3, Tailwind, Bootstrap, BEM, Accessibility (WCAG), Accessibility Auditing  
-- **Back-End:** Node.js (Express), Python (Flask), PHP (Drupal)  
-- **Testing & Quality:** Jest, Playwright, Unit & Integration Testing, Code Reviews, CI/CD, Clean Code Practices  
+- **Front-End:** JavaScript, React, Vue, Next.js, HTML5, CSS3, Tailwind, Bootstrap, BEM, WCAG, Accessibility Auditing  
+- **Back-End:** Node.js (Express), PHP (Drupal), Python (Flask)  
+- **Testing:** Jest, Playwright, Unit & Integration Testing, Code Reviews, CI/CD  
 - **Databases:** MySQL, MongoDB (basic knowledge)  
-- **Tools:** Git, Docker, Storybook, AI-assisted coding (Windsurf IDE), VS Code, Postman  
-- **Collaboration:** REST APIs, Redux, Vuex, Pinia, Agile/Scrum, Technical Writing, Mentorship, Technical Training, Public Speaking  
+- **Tools:** Git, Docker, Storybook, Windsurf IDE (AI-assisted coding), VS Code, Postman  
+- **Other:** REST APIs, Redux, Vuex, Pinia, Agile/Scrum, Technical Writing, Technical Training, Public Speaking  
 - **Languages:** English (C2), French (A2), Russian (Native)  
 
 ## PROFESSIONAL EXPERIENCE
@@ -56,10 +56,8 @@ Passionate full-stack engineer with 6+ years designing and delivering robust, sc
 **Master of Electric and Electronics Engineering | Bauman Moscow State Technical University | 2005–2012**
 
 ## HIGHLIGHTS & EXTRAS
-- **Leadership:** Guide technical direction and mentor teams on best practices, architecture, and code quality.  
-- **Impact:** Deliver user-focused solutions that improve product quality, performance, and accessibility.  
-- **Technical Depth:** Trusted for deep understanding of web technologies and ability to solve complex challenges.  
-- **Core Expertise:** Rely on strong fundamentals in JavaScript, HTML, CSS, and modern frameworks to build scalable systems.
-- **Accessibility:** Champion for inclusive design and accessibility compliance (WCAG).
-- **AI Tools:** Leverage AI-powered IDE assistants to accelerate development and learning.  
-- **Public Speaking:** Presented at national conferences to audiences of 200+ on technical topics.  
+- **Code Quality:** Advocate for clean code best practices, writing maintainable, modular, and well-tested code.  
+- **Core Expertise:** In web development, rely on deep knowledge of core technologies (JavaScript, HTML, CSS) rather than solely on frameworks.
+- **Accessibility:** Lead advocate for inclusive design; go-to person for A11y compliance.  
+- **AI Tools:** Regularly use AI-powered IDE assistants for productivity and learning.  
+- **Public Speaking:** Delivered technical presentations to 200+ attendees at national conferences.  
