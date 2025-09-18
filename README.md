@@ -54,9 +54,3 @@ Edit the company files to customize content and styling.
 node generate.js list    # List all company versions
 npm run clean            # Clean output directory
 ```
-
-## Troubleshooting
-
-- **"pandoc: command not found"**: Install with `brew install pandoc`
-- **"weasyprint: command not found"**: Install with `brew install weasyprint`
-- **Styling issues**: Check CSS file paths and syntax

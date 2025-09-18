@@ -9,7 +9,7 @@ Winnipeg, Manitoba, Canada
 Passionate and versatile web developer with 6+ years of experience building responsive, accessible, and high-performance web applications. Deep expertise in JavaScript, HTML, CSS, TypeScript, React, Vue, and Node.js, with a strong track record in WCAG accessibility, UI/UX optimization, and enterprise-scale systems. Skilled in AI-powered coding tools to accelerate delivery and improve quality. Experienced in client-facing roles, training, technical writing, and public speaking. Based in Manitoba and committed to long-term career growth in the province.
 
 ## CORE SKILLS
-- **Front-End:** JavaScript, React, Vue, Next.js, HTML5, CSS3, SASS, Tailwind, Bootstrap, BEM, WCAG, Accessibility Auditing  
+- **Front-End:** JavaScript, TypeScript, React, Vue, Next.js, HTML5, CSS3, SASS, Tailwind, Bootstrap, BEM, WCAG, Accessibility Auditing  
 - **Back-End:** Node.js (Express), PHP (Drupal), Python (Flask)  
 - **Testing:** Jest, Playwright, Unit & Integration Testing, Code Reviews, CI/CD  
 - **Databases:** MySQL, MongoDB (basic knowledge)  
