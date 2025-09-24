@@ -14,7 +14,17 @@ npm run setup
 # Ubuntu/Debian
 sudo apt install pandoc weasyprint
 npm run setup
+
+# Windows (using Chocolatey - https://chocolatey.org/install)
+choco install -y pandoc weasyprint
+npm run setup
+
+# Windows (alternative using Scoop - https://scoop.sh/)
+scoop install pandoc weasyprint
+npm run setup
 ```
+
+> **Note for Windows:** If you encounter any issues with WeasyPrint, you may need to install the [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
 ### Environment Variables
 
@@ -46,7 +56,7 @@ This will:
 2. Copy default styles → `custom_src/google/google-styles.css`
 3. Generate `output/google-resume-latest.pdf`
 
-Edit the company files to customize content and styling.
+Edit the company files to customize content and/or styling. Next time you run `npm run build:company google` it will generate a PDF with an updated version of this resume
 
 ### Other Commands
 

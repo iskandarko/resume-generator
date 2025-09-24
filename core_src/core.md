@@ -30,7 +30,7 @@ Passionate and versatile web developer with 6+ years of experience building resp
 **Hybrid | Montreal, QC | May 2022 – Jul 2025**  
 - Developed 20+ content-heavy websites and interactive applications for government agencies and universities - using JavaScript, HTML, CSS, React, Vue, PHP, and Drupal.  
 - Led accessibility initiatives, conducting 10+ WCAG audits and remediations to meet compliance standards.  
-- Migrated a complex startup platform to Vue 3, delivering new features and reusable components.  
+- Migrated a complex startup platform from Vue 2 to Vue 3, delivering new features and reusable components.  
 - Designed a custom Mapbox-based interactive map, digitizing non-standard regional boundaries using geospatial data processing (OSM, Turf.js).  
 - Converted a website into a PWA enabling offline access, increasing user base by 35%.  
 - Automated Hubspot to Airtable workflows, saving ~3 hours per budget update.  

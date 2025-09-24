@@ -1,0 +1,222 @@
+/* Professional Resume CSS - Clean, Minimal Design */
+
+/* Page setup for PDF generation */
+@page {
+  margin: 15mm;
+  size: A4;
+}
+
+/* Base typography and layout */
+html {
+  font-size: 11pt;
+  line-height: 1.5;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #2c3e50;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 1.5rem;
+  max-width: none;
+}
+
+/* Typography hierarchy */
+
+/* Name/Title */
+h1 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1a202c;
+  margin: 0 0 0.3rem 0;
+  letter-spacing: -0.02em;
+}
+
+/* Section headers */
+h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin: 1.2rem 0 0.6rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.2rem;
+}
+
+/* Job titles/subsections */
+h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #2d3748;
+  margin: 1rem 0 0.2rem 0;
+}
+
+/* Company/Institution names */
+h4 {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #4a5568;
+  margin: 0 0 0.4rem 0;
+  font-style: italic;
+}
+
+/* Contact information and subtitle */
+h1 + p {
+  font-size: 0.95rem;
+  color: #4a5568;
+  margin: 0.2rem 0 0.8rem 0;
+  font-weight: 500;
+}
+
+/* Paragraphs */
+p {
+  margin: 0 0 0.6rem 0;
+  text-align: left;
+}
+
+/* Lists */
+ul {
+  margin: 0.5rem 0 1rem 1.2rem;
+  padding: 0;
+}
+
+ol {
+  margin: 0.5rem 0 1rem 1.2rem;
+  padding: 0;
+}
+
+li {
+  margin: 0.2rem 0;
+  line-height: 1.5;
+}
+
+/* Links */
+a {
+  color: #3182ce;
+  text-decoration: none;
+  text-transform: lowercase;
+}
+
+a:hover {
+  color: #2c5aa0;
+  text-decoration: underline;
+}
+
+/* Bold text */
+strong {
+  font-weight: 600;
+  color: #1a202c;
+}
+
+/* Emphasized text */
+em {
+  font-style: italic;
+  color: #4a5568;
+}
+
+/* Code/technical terms */
+code {
+  font-family: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, 'Courier New', monospace;
+  font-size: 0.9em;
+  background-color: #f7fafc;
+  padding: 0.1em 0.3em;
+  border-radius: 0.2em;
+  color: #2d3748;
+}
+
+/* Skills section special formatting */
+h2:contains("SKILLS") + ul,
+h2:contains("CORE SKILLS") + ul,
+h2:contains("TECHNICAL SKILLS") + ul {
+  columns: 2;
+  column-gap: 2rem;
+  margin-bottom: 1.2rem;
+}
+
+/* Remove top margin from first section */
+h2:first-of-type {
+  margin-top: 0.5rem;
+}
+
+/* Spacing adjustments for experience entries */
+h3 + h4 {
+  margin-top: 0;
+}
+
+h4 + p,
+h4 + ul {
+  margin-top: 0.3rem;
+}
+
+/* Print-specific optimizations */
+@media print {
+  body {
+    padding: 0.8rem;
+    font-size: 10.5pt;
+    line-height: 1.4;
+  }
+  
+  h1 {
+    font-size: 1.6rem;
+  }
+  
+  h2 {
+    font-size: 1rem;
+    page-break-after: avoid;
+    margin-top: 0.8rem;
+    margin-bottom: 0.4rem;
+  }
+  
+  h3 {
+    font-size: 0.95rem;
+    page-break-after: avoid;
+  }
+  
+  h3, h4 {
+    page-break-after: avoid;
+  }
+  
+  /* Less aggressive page break rules */
+  ul, ol {
+    page-break-inside: auto;
+    orphans: 1;
+    widows: 1;
+    margin-bottom: 0.6rem;
+  }
+  
+  p {
+    page-break-inside: auto;
+    orphans: 1;
+    widows: 1;
+  }
+  
+  /* Keep job entries together but allow breaking if needed */
+  h3 {
+    page-break-before: auto;
+  }
+  
+  li {
+    margin: 0.1rem 0;
+  }
+}
+
+/* Utility classes */
+.no-break {
+  page-break-inside: avoid;
+}
+
+.page-break {
+  page-break-before: always;
+}
+
+.text-muted {
+  color: #6c757d;
+}
+
+.text-small {
+  font-size: 0.9rem;
+}
