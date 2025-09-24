@@ -1,63 +1,40 @@
-# ISKANDAR MAMADNAZAROV
-## Front-End / Full-Stack Web Developer
-**React, Vue, TypeScript, Node.js, Accessibility**  
-Winnipeg, Manitoba, Canada  
-**Email:** [iskandarko@gmail.com](mailto:iskandarko@gmail.com) | **Phone:** +1 (438) 779-0593  
-**LinkedIn:** [linkedin.com/in/iskandar-m](https://linkedin.com/in/iskandar-m) | **Website:** [iskandarko.github.io/website](https://iskandarko.github.io/website)  | **GitHub:** [iskandarko](https://github.com/iskandarko)
+# [YOUR FULL NAME]
+## [YOUR TITLE]
+**[PRIMARY SKILLS]**\
+[Your Location]\
+**Email:** [your.email@example.com](mailto:your.email@example.com) | **Phone:** [Your Phone Number]\
+**LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile) | **Portfolio:** [yourwebsite.com](https://yourwebsite.com) | **GitHub:** [yourgithub](https://github.com/yourgithub)
 
 ## SUMMARY
-Passionate and versatile web developer with 6+ years of experience building responsive, accessible, and high-performance web applications. Deep expertise in JavaScript, HTML, CSS, TypeScript, React, Vue, and Node.js, with a strong track record in WCAG accessibility, UI/UX optimization, and enterprise-scale systems. Skilled in AI-powered coding tools to accelerate delivery and improve quality. Experienced in client-facing roles, training, technical writing, and public speaking. Based in Manitoba and committed to long-term career growth in the province.
+[Your professional summary highlighting experience, expertise, and career goals]
 
 ## CORE SKILLS
-- **Front-End:** JavaScript, TypeScript, React, Vue, Next.js, HTML5, CSS3, SASS, Tailwind, Bootstrap, BEM, WCAG, Accessibility Auditing  
-- **Back-End:** Node.js (Express), PHP (Drupal), Python (Flask)  
-- **Testing:** Jest, Playwright, Unit & Integration Testing, Code Reviews, CI/CD  
-- **Databases:** MySQL, MongoDB (basic knowledge)  
-- **Tools:** Git, Docker, Storybook, Windsurf IDE (AI-assisted coding), VS Code, Postman  
-- **Other:** REST APIs, Redux, Vuex, Pinia, Agile/Scrum, Technical Writing, Technical Training, Public Speaking  
-- **Languages:** English (C2), French (A2), Russian (Native)  
+- **[Skill Area 1]:** [List relevant skills for skill area]\
+- **[Skill Area 2]:** [List relevant skills for skill area]\
+- **[Skill Area 3]:** [List relevant skills for skill area]\
+- **[Skill Area 4]:** [List relevant skills for skill area]\
+- **[Skill Area 5]:** [List relevant skills for skill area]\
 
 ## PROFESSIONAL EXPERIENCE
 
-### Full-Stack Web Developer | Independent Contractor
-**Remote | Winnipeg, MB | Jul 2025 – Present**  
-- Build modern, responsive, and accessible web applications using React, Next.js, Vue, TypeScript, Tailwind, and Node.js.  
-- Contribute to scientific research projects (in biotech), including data analysis and visualization.  
-- Collaborate with stakeholders to deliver user-focused web applications.  
-- Integrate AI-assisted coding tools (Windsurf IDE, Claude, Gemeni, GPT) to accelerate development and refactoring.  
+### [Your Job Title] | [Company Name] | [Company Website]
+**[Location] | [Month Year] – [Present/End Date]**  
+- [Accomplishment 1]\
+- [Accomplishment 2]\
+- [Accomplishment 3]\
 
-### Front-End Developer | Evolving Web | [evolvingweb.com](https://evolvingweb.com)
-**Hybrid | Montreal, QC | May 2022 – Jul 2025**  
-- Developed 20+ content-heavy websites and interactive applications for government agencies and universities - using JavaScript, HTML, CSS, React, Vue, PHP, and Drupal.  
-- Led accessibility initiatives, conducting 10+ WCAG audits and remediations to meet compliance standards.  
-- Migrated a complex startup platform from Vue 2 to Vue 3, delivering new features and reusable components.  
-- Designed a custom Mapbox-based interactive map, digitizing non-standard regional boundaries using geospatial data processing (OSM, Turf.js).  
-- Converted a website into a PWA enabling offline access, increasing user base by 35%.  
-- Automated Hubspot to Airtable workflows, saving ~3 hours per budget update.  
-- Delivered conference talks (Toronto, Ottawa, Montreal) and client training sessions.  
+### [Your Job Title] | [Company Name] | [Company Website]
+**[Location] | [Month Year] – [Month Year]**  
+- [Accomplishment 1]\
+- [Accomplishment 2]\
+- [Accomplishment 3]\
 
-### Developer | Kaspersky Lab | [kaspersky.com](https://kaspersky.com)
-**Remote | Moscow, Russia | Aug 2021 – May 2022**  
-- Contributed to company's flagship product - Kaspersky Security Center Web Console - using React, TypeScript, and Node.js.  
-- Implemented 20+ features improving functionality, security, and performance.  
-- Increased unit test coverage by 15%, reaching 90% overall.  
-- Improved logging system, reducing client issue resolution time.  
-
-### Developer / Technical Writer | Kaspersky Lab | [kaspersky.com](https://kaspersky.com)
-**On-Site | Moscow, Russia | Aug 2019 – Aug 2021**  
-- Maintained and enhanced a Python/Flask localization testing system, automating and replacing manual text validation.  
-- Delivered UI and backend improvements for internal developer tools.  
-- Advanced from technical writing to a full-time developer role by delivering impactful internal development projects.  
-
-### Additional Experience
-**Senior Engineering Coordinator | SIBUR | 2012–2019**  – Led engineering coordination for large-scale oil and gas EPC projects, developed documentation standards, and managed a 20-person team.
+[Repeat for additional positions, starting with most recent]
 
 ## EDUCATION
-**Master of Electric and Electronics Engineering | Bauman Moscow State Technical University | 2005–2012**
+**[Your Degree] | [University Name] | [Graduation Year]**
 
 ## HIGHLIGHTS & EXTRAS
-- **Code Quality:** Advocate for clean code best practices, writing maintainable, modular, and well-tested code.  
-- **Core Expertise:** In web development, rely on deep knowledge of core technologies (JavaScript, HTML, CSS) rather than solely on frameworks.
-- **Accessibility:** Lead advocate for inclusive design; go-to person for A11y compliance.  
-- **AI Tools:** Regularly use AI-powered IDE assistants for productivity and learning.  
-- **Public Speaking:** Delivered technical presentations to 200+ attendees at national conferences.  
+- [Highlight 1]\
+- [Highlight 2]\
+- [Highlight 3]\
